@@ -221,7 +221,7 @@ The notation makes claims that data can confirm or refute, each with a named mea
 
 ## First Application: the Dual-Binary Model
 
-RVD was developed inside the Dual-Binary Model of Gender and Sexuality, which uses it to sort people by body and attraction and to give young people time to mature before anything irreversible is done. There, prediction 3 becomes a specific claim: in gender-nonconforming girls, persistence should rise with assertiveness, and in boys it should not. The model is included in this repository under [applications/Dual-Binary-Model](applications/Dual-Binary-Model/Dual-Binary-Model.md); the notation stands on its own.
+RVD was developed inside the Dual-Binary Model of Gender and Sexuality, which uses it to sort people by body and attraction and to give young people time to mature before anything irreversible is done. There, prediction 3 becomes a specific claim: in gender-nonconforming girls, persistence should rise with assertiveness, and in boys it should not. The model is included in this repository under [applications/Dual-Binary-Model](Dual-Binary-Model.md); the notation stands on its own.
 
 ## Appendix: full notation
 

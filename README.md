@@ -10,8 +10,8 @@ Aidan John Walsh · 12 December 2026
 | --- | --- |
 | [Relational-Vector-Dynamics.md](Relational-Vector-Dynamics.md) · [PDF](Relational-Vector-Dynamics.pdf) | The notation: elements, coding a person, counting rules, worked cases, pairs, groups, lineage and predictions |
 | [PREREGISTRATION.md](PREREGISTRATION.md) | The four predictions, registered with their tests and the results that would count against them |
-| [applications/Dual-Binary-Model](applications/Dual-Binary-Model/Dual-Binary-Model.md) · [PDF](applications/Dual-Binary-Model/Dual-Binary-Model.pdf) | First application: the Dual-Binary Model of Gender and Sexuality |
-| [Anticipated Objections](applications/Dual-Binary-Model/ANTICIPATED-OBJECTIONS.md) | Brief answers to the responses the model can expect |
+| [Dual-Binary-Model.md](Dual-Binary-Model.md) · [PDF](Dual-Binary-Model.pdf) | First application: the Dual-Binary Model of Gender and Sexuality |
+| [Anticipated Objections](ANTICIPATED-OBJECTIONS.md) | Brief answers to the responses the model can expect |
 
 ## Authorship: who did what
 

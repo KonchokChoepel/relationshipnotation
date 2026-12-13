@@ -86,7 +86,7 @@ In short: everyone starts unresolved. A person is mature when they are content i
 
 ## The Notation: RVD applied
 
-The model is written in [Relational Vector Dynamics (RVD)](../../Relational-Vector-Dynamics.md), the main artefact of this repository. RVD sets out the full counting rules, pair and group mechanics, worked cases and predictions; this section shows only how the Dual-Binary Model uses them.
+The model is written in [Relational Vector Dynamics (RVD)](Relational-Vector-Dynamics.md), the main artefact of this repository. RVD sets out the full counting rules, pair and group mechanics, worked cases and predictions; this section shows only how the Dual-Binary Model uses them.
 
 | Configuration | Code | Index at full stability |
 | --- | --- | --- |
@@ -199,7 +199,7 @@ In short: each prediction names its measure, so each can be tested with instrume
 
 ## What Would Change the Model
 
-Each core claim is held until the evidence below says otherwise. The predictions above are registered in [PREREGISTRATION.md](../../PREREGISTRATION.md) in this repository.
+Each core claim is held until the evidence below says otherwise. The predictions above are registered in [PREREGISTRATION.md](PREREGISTRATION.md) in this repository.
 
 | Claim | Revised if |
 | --- | --- |

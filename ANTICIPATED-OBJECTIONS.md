@@ -10,7 +10,7 @@ The study most often cited followed young people at the Amsterdam clinic and fou
 
 ## "You are generalising from your own experience."
 
-The testimony is where the model starts, not what it rests on. The model rests on its predictions, which were registered in advance in [PREREGISTRATION.md](../../PREREGISTRATION.md), and on the existing desistance data. Anyone can test the predictions, and they don't depend on believing the author.
+The testimony is where the model starts, not what it rests on. The model rests on its predictions, which were registered in advance in [PREREGISTRATION.md](PREREGISTRATION.md), and on the existing desistance data. Anyone can test the predictions, and they don't depend on believing the author.
 
 ## "These young people are in real distress, and many are suicidal."
 
